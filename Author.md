@@ -1,4 +1,3 @@
-## Author
 An Author model will usually be created via deserialization of the Course JSON response. Multiple Author models can be included in the JSON response but the properties for each Author will remain the same.
 
 ### Author Properties

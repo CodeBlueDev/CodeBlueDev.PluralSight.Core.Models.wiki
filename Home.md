@@ -57,7 +57,7 @@ To find more information about the models or their properties select an item bel
 - [[Course]]
     - Properties
     - Sample JSON
-- [[CourseClip]]
+- [[Course Clip]]
     - Properties
     - Sample JSON
 - [[Course Image]]

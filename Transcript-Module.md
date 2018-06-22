@@ -5,7 +5,7 @@ A Transcript Module model will be created via deserialization of the Transcript 
 |:-------:|-----------|
 |Title|The title of the [Course Module](#course-module) the Transcript is for.|
 |PlayerUrl|The url of the [Course Module](#course-module) the Transcript is for.|
-|[Clips](#transcript-clip)|The Transcript Clip(s) associated with the Transcript Module.|
+|[Clips](#transcript-module-clip)|The Transcript Clip(s) associated with the Transcript Module.|
 
 ### Transcript Module Sample JSON
 

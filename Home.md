@@ -1,4 +1,10 @@
-PluralSight changed the way their API works in what we can only assume is an effort to obfuscate the API or perhaps reuse the base urls in a more dynamic way. Once a user has logged in to the PluralSight website, the urls are sent to the client in JavaScript form. By inspecting the source the following base urls can be found:
+# CodeBlueDev.PluralSight.Core.Models
+
+A .NET library containing PluralSight domain models that can be utilized by other .NET projects.
+
+PluralSight changed the way their API works in what we can only assume is an effort to reuse the base urls in a more dynamic way.
+Once a user has logged in to the PluralSight website, the urls are sent to the client in JavaScript form.
+By inspecting the source the following base URLs can be found:
 
 ```js
 API_LEARNER_ROOT = "//app.pluralsight.com/learner"
@@ -11,7 +17,8 @@ ANDROID_APP_ID = "com.pluralsight"
 MONOLITH_BASE_URL = "app.pluralsight.com"
 ```
 
-By inspecting some of the other main.js files that are included in the HTML these base Urls are used to generate the API urls. Their respective purposes can be gathered from the key associated to them.
+By inspecting some of the other main.js files that are included in the PluralSight HTML it can be seen how these base URLs are used to generate the API URLs.
+Their respective purposes can be gathered from the key associated to them.
 
 ```js
 courses:API_LEARNER_ROOT+"/courses",
@@ -44,48 +51,50 @@ search:API_SEARCH_ROOT,
 autoComplete:API_LEARNER_ROOT+"/search/auto-complete",
 ```
 
+These values can also be determined somewhat by analyzing network traffic from the client and server.
+
 In this case, the models were derived from the `courseContent:API_CONTENT_ROOT+"/courses/:courseId"` url. For the models used in this document the course url would look something like: https://app.pluralsight.com/learner/content/courses/windows-forms-best-practices.
 
-The Transcript models were derived from the `courseTranscript:API_LEARNER_ROOT+"/courses/:courseId/transcript"` url. For the models used in this document the course url would look something like: https://app.pluralsight.com/learner/courses/windows-forms-best-practices/transcript.
+Transcript models were derived from the `courseTranscript:API_LEARNER_ROOT+"/courses/:courseId/transcript"` URL. For the models used in this document the course URL would look something like: https://app.pluralsight.com/learner/courses/windows-forms-best-practices/transcript.
 
 To find more information about the models or their properties select an item below.
 
 ## Contents
-- [[Author]]
+- [Author](#author)
     - Properties
     - Sample JSON
-- [[Course]]
+- [Course](#course)
     - Properties
     - Sample JSON
-- [[Course Clip]]
+- [Course Exercise Files](#course-exercise-files)
     - Properties
     - Sample JSON
-- [[Course Image]]
+- [Course Level](#course-level)
     - Properties
     - Sample JSON
-- [[Course Level]]
+- [Course Module](#course-module)
     - Properties
     - Sample JSON
-- [[Course Module]]
+- [Course Module Clip](#course-module-clip)
     - Properties
     - Sample JSON
-- [[Course Rating]]
+- [Course Rating](#course-rating)
     - Properties
     - Sample JSON
-- [[Retired]]
+- [Image](#image)
     - Properties
     - Sample JSON
-- [[Skill Path]]
+- [Skill Path](#skill-path)
     - Properties
     - Sample JSON
-- [[Transcript]]
+- [Transcript](#transcript)
     - Properties
-- [[Transcript Clip]]
-    - Properties
-    - Sample JSON
-- [[Transcript Module]]
+- [Transcript Module](#transcript-module)
     - Properties
     - Sample JSON
-- [[Transcript Segment]]
+- [Transcript Module Clip](#transcript-module-clip)
+    - Properties
+    - Sample JSON
+- [Transcript Module Clip Segment](#transcript-segment)
     - Properties
     - Sample JSON

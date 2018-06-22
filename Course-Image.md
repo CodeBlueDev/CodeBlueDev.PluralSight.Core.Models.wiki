@@ -1,18 +1,18 @@
-A Course Image model will be created via deserialization of the Course JSON response. Only a single Course Image model should be contained in the JSON response.
+An Image model will at least be created via deserialization of the Course JSON response. 
 
-### Course Image Properties
+### Image Properties
 |Property |Description|
 |:-------:|-----------|
-|CourseListUrl|The course list image url.|
-|DefaultUrl|The default image url.|
-|SmallUrl|The small image url.|
+|Alt|The alternate text for the image.|
+|Url|The Url for the iamge.|
+|IsDefault|The value indicating whether the image is the default image.|
 
-### Course Image Sample JSON
+### Image Sample JSON
 
 ```json
-{ 
-  "courseListUrl":"//pluralsight-res.cloudinary.com/image/upload/w_120/pluralsight-static/course-images/play-by-play-csharp-q-and-a-with-scott-allen-and-jon-skeet-v1.jpg",
-  "defaultUrl":"//pluralsight-res.cloudinary.com/image/upload/w_1200/pluralsight-static/course-images/play-by-play-csharp-q-and-a-with-scott-allen-and-jon-skeet-v1.jpg",
-  "smallUrl":"//pluralsight-res.cloudinary.com/image/upload/w_400/pluralsight-static/course-images/play-by-play-csharp-q-and-a-with-scott-allen-and-jon-skeet-v1.jpg"
+{
+  "alt": "Windows Forms Best Practices",
+  "url": "https://pluralsight.imgix.net/course-images/windows-forms-best-practices-v1.jpg",
+  "isDefault": false
 }
 ```
